@@ -1,7 +1,7 @@
-# Dev Site Event Data & Instrumentation
+# I/O Site Event Data & Instrumentation
 
 <!-- toc -->
-- [Dev Site Event Data & Instrumentation](#dev-site-event-data--instrumentation)
+- [I/O Site Event Data & Instrumentation](#io-site-event-data--instrumentation)
   - [Tessen Events](#tessen-events)
     - [Event data](#event-data)
       - [Theme events](#theme-events)
@@ -16,8 +16,7 @@
 
 <!-- tocstop -->
 
-The event data and instrumentation approach for the Dev Site is similar to that of the [Doc Site](https://github.com/newrelic/docs-website/wiki/Event-Data--and--Instrumentation). There are several different ways to view this data
-to track site behavior and other site analytics. If you work for New Relic and have questions on how this data is used,
+The event data and instrumentation approach for the I/O Site is similar to that of the [Doc Site](https://github.com/newrelic/docs-website/wiki/Event-Data--and--Instrumentation). There are several different ways to view this data to track site behavior and other site analytics. If you work for New Relic and have questions on how this data is used,
 where it's available in NR1 Dashboards or Amplitude or GA, please reach out the Developer Enablement help channel in Slack for assistance.
 
 ## Tessen Events
@@ -34,13 +33,13 @@ The following events come from the theme, and are not specific to this site:
 
 |ActionName |Action Trigger|
 |-------|------------------|
-|`TDEV_ErrorPage_error404`| occurs when a specified URL is redirected to a 404 page|
-|`TDEV_GlobalSearch_swiftypeSearchInput`| occurs when a user inputs a search into the global search bar|
-|`TDEV_CreateIssue_createAnIssueClick`| occurs when the create issue button is clicked|
-|`TDEV_EditPage_editThisPageClick`| occurs when edit page button is clicked |
-|`TDEV_CodeBlock_copyCodeBlockClick`| occurs when the copy code block button is clicked|
-|`TDEV_LinkClick_InternalLinkClick`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
-|`TDEV_LinkClick_ExternalLinkClick`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
+|`TIO_ErrorPage_error404`| occurs when a specified URL is redirected to a 404 page|
+|`TIO_GlobalSearch_swiftypeSearchInput`| occurs when a user inputs a search into the global search bar|
+|`TIO_CreateIssue_createAnIssueClick`| occurs when the create issue button is clicked|
+|`TIO_EditPage_editThisPageClick`| occurs when edit page button is clicked |
+|`TIO_CodeBlock_copyCodeBlockClick`| occurs when the copy code block button is clicked|
+|`TIO_LinkClick_InternalLinkClick`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
+|`TIO_LinkClick_ExternalLinkClick`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
 
 #### In-site events
 
@@ -48,24 +47,22 @@ The following events are specific to the developer site:
 
 |ActionName| Action Trigger|
 |----------|---------------|
-`TDEV_DocPageView_pageView` |occurs when a dev page is viewed |
-`TDEV_QuickstartInstall_instantObservability` |occurs when the install or see installation docs quickstart button is clicked|
-`TDEV_QuickstartCatalogSearch_instantObservability` |occurs when a user searches for a quickstart |
-`TDEV_QuickstartCatalogSearch_instantObservability` |occurs when a user clicks on a navigation filter option |
-`TDEV_QuickstartClick_instantObservability` |occurs when a user clicks on a quickstart |
-`TDEV_QuickstartViewToggle_instantObservability` | occurs when a user clicks on list view or grid view|
-`TDEV_QuickstartTabToggle_instantObservability` |occurs when a user clicks on a tab button |
-`TDEV_QuickstartViewRepoClick_instantObservability` | occurs when a user clicks on the view repo button|
-`TDEV_BuildYourOwnQuickstartClick_instantObservability` |occurs when a user clicks on build your own quickstart button|
-`TDEV_GuidedInstallClick_instantObservability` |occurs when a user clicks on guided install quickstart tile|
-`TDEV_QuickstartDetailsSignUpClick_instantObservability` |occurs when a user clicks on the sign up link on a quick start details page |
-`TDEV_QuickstartDetailsLoginClick_instantObservability` |occurs when a user clicks on the login link on a quick start details page |
-`TDEV_QuickstartDetailsCommunityClick_instantObservability` |occurs when a user clicks on the community (Explorer's Hub) link on a quickstart details page|
-`TDEV_QuickstartDetailsSupportClick_instantObservability` |occurs when a user clicks on the community (Explorer's Hub) link on a quickstart details page|
-`TDEV_DocsTileClick_instantObservability` |occurs when a user clicks on the docs tile on a quickstart details page |
-`TDEV_DocPageLinkClick_stitchedPathLinkClick` |occurs when a user clicks on a button deemed a "stitched path" |
-`TDEV_PositiveFeedbackClick_feedbackThumbClick` |occurs when a user clicks on a positive feedback button |
-`TDEV_NegativeFeedbackClick_feedbackThumbClick` |occurs when a user clicks on a negative feedback button |
+`TIO_DocPageView_pageView` |occurs when an I/O page is viewed |
+`TIO_QuickstartInstall_instantObservability` |occurs when the install or see installation docs quickstart button is clicked|
+`TIO_QuickstartCatalogSearch_instantObservability` |occurs when a user searches for a quickstart |
+`TIO_QuickstartCatalogSearch_instantObservability` |occurs when a user clicks on a navigation filter option |
+`TIO_QuickstartClick_instantObservability` |occurs when a user clicks on a quickstart |
+`TIO_QuickstartViewToggle_instantObservability` | occurs when a user clicks on list view or grid view|
+`TIO_QuickstartTabToggle_instantObservability` |occurs when a user clicks on a tab button |
+`TIO_QuickstartViewRepoClick_instantObservability` | occurs when a user clicks on the view repo button|
+`TIO_BuildYourOwnQuickstartClick_instantObservability` |occurs when a user clicks on build your own quickstart button|
+`TIO_GuidedInstallClick_instantObservability` |occurs when a user clicks on guided install quickstart tile|
+`TIO_QuickstartDetailsSignUpClick_instantObservability` |occurs when a user clicks on the sign up link on a quick start details page |
+`TIO_QuickstartDetailsLoginClick_instantObservability` |occurs when a user clicks on the login link on a quick start details page |
+`TIO_QuickstartDetailsCommunityClick_instantObservability` |occurs when a user clicks on the community (Explorer's Hub) link on a quickstart details page|
+`TIO_QuickstartDetailsSupportClick_instantObservability` |occurs when a user clicks on the community (Explorer's Hub) link on a quickstart details page|
+`TIO_DocsTileClick_instantObservability` |occurs when a user clicks on the docs tile on a quickstart details page |
+`TIO_DocPageLinkClick_stitchedPathLinkClick` |occurs when a user clicks on a button deemed a "stitched path" |
 
 ### Tessen Instrumentation Example
 
