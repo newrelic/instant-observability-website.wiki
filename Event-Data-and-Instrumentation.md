@@ -34,23 +34,18 @@ The following events come from the theme, and are not specific to this site:
 |ActionName |Action Trigger|
 |-------|------------------|
 |`TIO_ErrorPage_error404`| occurs when a specified URL is redirected to a 404 page|
-|`TIO_GlobalSearch_swiftypeSearchInput`| occurs when a user inputs a search into the global search bar|
-|`TIO_CreateIssue_createAnIssueClick`| occurs when the create issue button is clicked|
-|`TIO_EditPage_editThisPageClick`| occurs when edit page button is clicked |
-|`TIO_CodeBlock_copyCodeBlockClick`| occurs when the copy code block button is clicked|
 |`TIO_LinkClick_InternalLinkClick`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
 |`TIO_LinkClick_ExternalLinkClick`| occurs when user clicks on any internal link. When this link is a nav item it will include the `navInteractionType` attribute |
 
 #### In-site events
 
-The following events are specific to the developer site:
+The following events are specific to the instant observability site:
 
 |ActionName| Action Trigger|
 |----------|---------------|
 `TIO_DocPageView_pageView` |occurs when an I/O page is viewed |
-`TIO_QuickstartInstall_instantObservability` |occurs when the install or see installation docs quickstart button is clicked|
-`TIO_QuickstartCatalogSearch_instantObservability` |occurs when a user searches for a quickstart |
-`TIO_QuickstartCatalogSearch_instantObservability` |occurs when a user clicks on a navigation filter option |
+`TIO_QuickstartInstall_instantObservability` |occurs when the `install` or see `installation docs` quickstart button is clicked|
+`TIO_QuickstartCatalogSearch_instantObservability` |occurs when a user searches for a quickstart or when a category is clicked |
 `TIO_QuickstartClick_instantObservability` |occurs when a user clicks on a quickstart |
 `TIO_QuickstartViewToggle_instantObservability` | occurs when a user clicks on list view or grid view|
 `TIO_QuickstartTabToggle_instantObservability` |occurs when a user clicks on a tab button |
@@ -63,6 +58,9 @@ The following events are specific to the developer site:
 `TIO_QuickstartDetailsSupportClick_instantObservability` |occurs when a user clicks on the community (Explorer's Hub) link on a quickstart details page|
 `TIO_DocsTileClick_instantObservability` |occurs when a user clicks on the docs tile on a quickstart details page |
 `TIO_DocPageLinkClick_stitchedPathLinkClick` |occurs when a user clicks on a button deemed a "stitched path" |
+`TIO_DarkModeToggle_darkModeToggleClick` | occurs when a user clicks the color mode toggle in the header |
+`TIO_QuickstartLanding_clickSuperTile` | occures when the CTA of a super tile is clicked |
+
 
 ### Tessen Instrumentation Example
 
@@ -98,7 +96,7 @@ To make sure Tessen is working correctly, you can alter the debug level either i
 
 ```bash
 > window.Tessen.debugLevel(2)
-tessen.min-1.3.0.js:202 Set debug level to 2 (verbose)
+tessen.min-1.4.0.js:202 Set debug level to 2 (verbose)
 < 2
 ```
 
