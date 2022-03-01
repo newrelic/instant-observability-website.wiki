@@ -19,6 +19,9 @@ The standout case is if we introduce a change (or changes) that cause problems i
 
 If there is a transient problem, or a particular functionality or aspect of the site is broken but not triggering an alert or due to a change made, rolling back the site may not resolve the issue.
 
+## Cache related
+The site is run behind a fastly account that handles cache cookies for us. If you believe this is an issue with the cache and it needs to be flushed, contact the website team in the #help-website slack channel.
+
 ## Links
 
 * [Gatsby Site](https://www.gatsbyjs.com/dashboard/34e708d2-68a1-48ca-b66f-d2604890b061/sites/ad414bb9-acb5-4ee1-940d-c061e344f843/deploys)
