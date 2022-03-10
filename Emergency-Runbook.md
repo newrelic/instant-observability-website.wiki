@@ -36,4 +36,6 @@ The site is run behind a fastly account that handles cache cookies for us. If yo
 
 * [Instant Observability Alert Conditions](https://staging-one.newrelic.com/nrai/alerts-classic/policies?account=10956800&state=99d467aa-fb12-7137-f307-1e1f2414b5cd)
 
-* [SSR / API Request Success Rate Check](https://staging.onenr.io/0Zyw48W2rw3)
+* [SSR Troubleshooting Dashboard Page](https://staging.onenr.io/0rVRVyWbKwa)
+
+* [SSR / API Request Success Rate Alert Condition](https://staging.onenr.io/0Zyw48W2rw3)
