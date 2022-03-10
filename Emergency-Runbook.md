@@ -34,7 +34,7 @@ The site is run behind a fastly account that handles cache cookies for us. If yo
 
 * [Java Details Synthetic Check](https://staging.onenr.io/0x0jlpBPdjW)
 
-* [Instant Observability Alert Conditions](https://staging-one.newrelic.com/nrai/alerts-classic/policies?account=10956800&state=99d467aa-fb12-7137-f307-1e1f2414b5cd)
+* [Instant Observability Alert Conditions](https://staging.onenr.io/0WBQ18kA5jx)
 
 * [SSR Troubleshooting Dashboard Page](https://staging.onenr.io/0rVRVyWbKwa)
 
