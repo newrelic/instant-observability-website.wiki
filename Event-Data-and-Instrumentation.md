@@ -12,6 +12,8 @@
     - [Event data](#event-data-1)
     - [Additional Properties](#additional-properties)
     - [Tracking Country specific sites](#tracking-country-specific-sites)
+  - [Custom Events](#custom-events)
+    - [Event & Attributes](#event--attributes)
   - [Testing Locally](#testing-locally)
 
 <!-- tocstop -->
@@ -141,6 +143,42 @@ To track the traffic to these pages you can do the Following in GA.
 2. Select NEW Segment
 3. Set your Conditions
 4. Select all Pages for docs/{country_code/
+
+## Custom Events
+
+We send [custom events](https://docs.newrelic.com/docs/data-apis/ingest-apis/event-api/introduction-event-api/) to New Relic for tracking API requests / our SSR pages.
+
+The event shape is:
+
+```none
+NerdGraphRequest {
+  success: boolean
+  errorMessage: string
+  requestBody: string
+  sortParam: string
+  searchParam: string
+  categoryParam: string
+  url: string
+}
+```
+
+### Event & Attributes
+
+The event we track is called `NerdGraphRequest` and has the following parameters:
+
+`success` - (Boolean) value indicating whether the API request was a success or failure.
+
+`errorMessage` - (String) message for the error encountered.
+
+`requestBody` - (String) body of the API request made.
+
+`url` - (String) URL of the requested page.
+
+`sortParam` - (String) value of the sort parameter in the page URL.
+
+`searchParam` - (String) value of the search parameter in the page URL.
+
+`categoryParam` - (String) value of the category parameter in the page URL.
 
 ## Testing Locally
 
