@@ -36,6 +36,3 @@ The site is run behind a fastly account that handles cache cookies for us. If yo
 
 * [Instant Observability Alert Conditions](https://staging.onenr.io/0WBQ18kA5jx)
 
-* [SSR Troubleshooting Dashboard Page](https://staging.onenr.io/0rVRVyWbKwa)
-
-* [SSR / API Request Success Rate Alert Condition](https://staging.onenr.io/0Zyw48W2rw3)
