@@ -26,13 +26,13 @@ The site is run behind a fastly account that handles cache cookies for us. If yo
 
 * [Gatsby Site](https://www.gatsbyjs.com/dashboard/34e708d2-68a1-48ca-b66f-d2604890b061/sites/ad414bb9-acb5-4ee1-940d-c061e344f843/deploys)
 
-* [Troubleshooting Dashboard](https://staging.onenr.io/0X8wokGmLwx)
+* [Troubleshooting Dashboard](https://staging.onenr.io/0z7wkkJ4nwL)
 
-* [NR Browser application](https://staging.onenr.io/0xVwglAnMRJ)
+* [NR Browser application](https://staging.onenr.io/0GbRmkYBZQy)
 
-* [Catalog Synthetic Check](https://staging.onenr.io/0dOQMXvD4jG)
+* [Catalog Synthetic Check](https://staging.onenr.io/0gbRKXr3ljE)
 
-* [Java Details Synthetic Check](https://staging.onenr.io/0x0jlpBPdjW)
+* [Java Details Synthetic Check](https://staging.onenr.io/0mMRNXYM5Qn)
 
-* [Instant Observability Alert Conditions](https://staging.onenr.io/0WBQ18kA5jx)
+* [Instant Observability Alert Conditions](https://staging.onenr.io/0eqwy8orpQn)
 
