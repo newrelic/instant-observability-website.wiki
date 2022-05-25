@@ -61,7 +61,9 @@ The following events are specific to the instant observability site:
 `TIO_DocsTileClick_instantObservability` |occurs when a user clicks on the docs tile on a quickstart details page |
 `TIO_DocPageLinkClick_stitchedPathLinkClick` |occurs when a user clicks on a button deemed a "stitched path" |
 `TIO_DarkModeToggle_darkModeToggleClick` | occurs when a user clicks the color mode toggle in the header |
-`TIO_QuickstartLanding_clickSuperTile` | occures when the CTA of a super tile is clicked |
+`TIO_QuickstartLanding_clickSuperTile` | occurs when the CTA of a super tile is clicked |
+`TIO_QuickstartPreview_viewPreview | occurs when a user visits the quickstart preview page |
+`TIO_QuickstartPreview_fetchAndParseError | occurs when an error is thrown on the quickstart preview page |
 
 
 ### Tessen Instrumentation Example
