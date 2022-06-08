@@ -28,7 +28,7 @@ The site is run behind a fastly account that handles cache cookies for us. If yo
 
 * [Troubleshooting Dashboard](https://staging.onenr.io/0z7wkkJ4nwL)
 
-* [NR Browser application](https://staging.onenr.io/0GbRmkYBZQy)
+* [NR Browser application](https://staging.onenr.io/0mMRNped8Qn)
 
 * [Catalog Synthetic Check](https://staging.onenr.io/0gbRKXr3ljE)
 
