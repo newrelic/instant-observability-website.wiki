@@ -36,5 +36,7 @@ The site is run behind a fastly account that handles cache cookies for us. If yo
 
 * [Instant Observability Alert Conditions](https://staging.onenr.io/0eqwy8orpQn)
 
+* [PagerDuty team](https://newrelic.pagerduty.com/teams/PISVADW/users)
+
 * [Quickstart preview dashboard](https://staging.onenr.io/0a7j96JyMQO)
 
