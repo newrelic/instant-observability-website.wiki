@@ -40,3 +40,5 @@ The site is run behind a fastly account that handles cache cookies for us. If yo
 
 * [Quickstart preview dashboard](https://staging.onenr.io/0a7j96JyMQO)
 
+* [Non-critical alert policy](https://staging-one.newrelic.com/nrai/alerts-classic/policies?account=11554270&state=af793661-2d42-24b0-5913-97a5a329b451)
+* [Critical alert policy](https://staging-one.newrelic.com/nrai/alerts-classic/policies?account=11554270&state=5e0306a6-8cdc-bbb3-da01-81aaf0eb7459)
