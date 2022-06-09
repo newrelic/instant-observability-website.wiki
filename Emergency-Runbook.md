@@ -26,7 +26,7 @@ The site is run behind a fastly account that handles cache cookies for us. If yo
 
 * [Gatsby Site](https://www.gatsbyjs.com/dashboard/34e708d2-68a1-48ca-b66f-d2604890b061/sites/ad414bb9-acb5-4ee1-940d-c061e344f843/deploys)
 
-* [Troubleshooting Dashboard](https://staging.onenr.io/0z7wkkJ4nwL)
+* [Troubleshooting Dashboard](https://staging.onenr.io/08dQeZ8VNwe)
 
 * [NR Browser application](https://staging.onenr.io/0mMRNped8Qn)
 
