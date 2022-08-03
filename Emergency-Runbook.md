@@ -30,9 +30,9 @@ The site is run behind a fastly account that handles cache cookies for us. If yo
 
 * [NR Browser application](https://staging.onenr.io/0mMRNped8Qn)
 
-* [Catalog Synthetic Check](https://staging.onenr.io/0rVRVoeAXja)
+* [Catalog Synthetic Check](https://staging.onenr.io/0PoR8bKWPQG)
 
-* [Landing page Synthetic Check](https://staging.onenr.io/0Zyw4NVY0j3)
+* [Landing page Synthetic Check](https://staging.onenr.io/0z7wkg2BnwL)
 
 * [Critical Alert Policy](https://staging.onenr.io/0EPwJBApgw7)
 
