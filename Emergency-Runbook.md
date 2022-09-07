@@ -22,6 +22,9 @@ If there is a transient problem, or a particular functionality or aspect of the 
 ## Cache related
 The site is run behind a fastly account that handles cache cookies for us. If you believe this is an issue with the cache and it needs to be flushed, contact the website team in the #help-website slack channel.
 
+## Redirect related
+Go to the Fastly documentation in the links below and follow the instructions for production redirect issues.
+
 ## Links
 
 * [Gatsby Site](https://www.gatsbyjs.com/dashboard/34e708d2-68a1-48ca-b66f-d2604890b061/sites/ad414bb9-acb5-4ee1-940d-c061e344f843/deploys)
@@ -42,3 +45,4 @@ The site is run behind a fastly account that handles cache cookies for us. If yo
 
 * [Quickstart preview dashboard](https://staging.onenr.io/0a7j96JyMQO)
 
+* [Fastly Documentation](https://newrelic.atlassian.net/wiki/spaces/GROWTHLIFECYCLE/pages/2617213023/I+O+Fastly+Documentation)
