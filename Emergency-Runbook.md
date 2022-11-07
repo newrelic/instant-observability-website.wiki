@@ -29,20 +29,20 @@ Go to the Fastly documentation in the links below and follow the instructions fo
 
 * [Gatsby Site](https://www.gatsbyjs.com/dashboard/34e708d2-68a1-48ca-b66f-d2604890b061/sites/ad414bb9-acb5-4ee1-940d-c061e344f843/deploys)
 
-* [Troubleshooting Dashboard](https://staging.onenr.io/0NgR70lDnjo)
+* [Troubleshooting Dashboard](https://staging.onenr.io/0GbRmbANNjy)
 
-* [NR Browser application](https://staging.onenr.io/0mMRNped8Qn)
+* [NR Browser application](https://staging.onenr.io/0NgR745Y0jo)
 
-* [Catalog Synthetic Check](https://staging.onenr.io/0PoR8bKWPQG)
+* [Catalog Synthetic Check](https://staging.onenr.io/08dQeqGLoQe)
 
-* [Landing page Synthetic Check](https://staging.onenr.io/0z7wkg2BnwL)
+* [Landing page Synthetic Check](https://staging.onenr.io/0Zyw4yB63R3)
 
-* [Critical Alert Policy](https://staging.onenr.io/0EPwJBApgw7)
+* [Critical Alert Policy](https://staging.onenr.io/0z7wk32omwL)
 
-* [Non-critical Alert Policy](https://staging.onenr.io/0a2wdZpv9jE)
+* [Non-critical Alert Policy](https://staging.onenr.io/01Owvbnvlwv)
 
-* [PagerDuty team](https://newrelic.pagerduty.com/teams/PISVADW/users)
+* [PagerDuty team](https://newrelic.pagerduty.com/teams/P14PZMN/users)
 
-* [Quickstart preview dashboard](https://staging.onenr.io/0a7j96JyMQO)
+* [Quickstart preview dashboard](https://staging.onenr.io/0a2wdn0LGjE)
 
 * [Fastly Documentation](https://newrelic.atlassian.net/wiki/spaces/GROWTHLIFECYCLE/pages/2617213023/I+O+Fastly+Documentation)
