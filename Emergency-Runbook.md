@@ -11,7 +11,7 @@ Steps to redeploy in Gatsby Cloud:
 3. Click View production history to see all the previous builds that have run.
 4. Find the appropriate build to roll back to. Click Publish to deploy that build of the site.
 5. Validate once the deploy is finished.
-6. Notify the team and the @hero in #help-deven-websites of the rollback so we can address the underlying issue.
+6. Notify the team and the @hero in #help-documentation of the rollback so we can address the underlying issue.
 
 ## When to rollback a release
 
